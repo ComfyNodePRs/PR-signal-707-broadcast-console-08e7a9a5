@@ -128,7 +128,10 @@ def main() -> int:
     assert proj["dependencies"] == [], "Expected zero PyPI dependencies!"
     assert proj["license"] == {"file": "LICENSE"}, "License must use {file = 'LICENSE'}!"
     assert comfy["PublisherId"] == "fluxus"
-    assert comfy.get("Icon", "") == ""
+    icon_url = comfy.get("Icon", "")
+    assert "raw.githubusercontent.com" not in icon_url
+    banner_url = comfy.get("Banner", "")
+    assert "raw.githubusercontent.com" not in banner_url
     assert "example_workflows" in comfy.get("includes", [])
 
     # Verify workflow + subgraph JSON integrity

@@ -41,6 +41,7 @@ Documentation = "https://github.com/jbrick2070/signal-707-broadcast-console#read
 [tool.comfy]
 PublisherId = "fluxus"
 DisplayName = "Signal 707 Broadcast Console"
-Icon = ""
+Icon = "https://cdn.jsdelivr.net/gh/jbrick2070/signal-707-broadcast-console@main/assets/signal_707_icon_400.png"
+Banner = "https://cdn.jsdelivr.net/gh/jbrick2070/signal-707-broadcast-console@main/assets/signal_707_banner.jpg"
 "requires-comfyui" = ">=0.46.0"
 includes = ["example_workflows", "subgraphs"]
