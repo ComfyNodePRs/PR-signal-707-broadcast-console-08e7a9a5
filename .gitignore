@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+api_exports/
+.venv/
+.ruff_cache/
+.pytest_cache/

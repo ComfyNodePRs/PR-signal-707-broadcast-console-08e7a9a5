@@ -1,0 +1,46 @@
+[project]
+name = "signal-707-broadcast-console"
+version = "1.0.0"
+description = "Zero-Python 707-node 100% comfy-core Broadcast Anthology Studio workflow and optical post Subgraph blueprints for 16 GB GPUs — on-canvas LLM showrunner, 4-Act Stable Audio score, 20-shot Z-Image-Turbo keyframes, LTX-Video motion, 3-frame optical dissolves, and native H.264/AAC mastering."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+authors = [
+    {name = "Jeffrey Brick", email = "jbrick2070@gmail.com"},
+]
+keywords = [
+    "workflow",
+    "templates",
+    "subgraphs",
+    "broadcast",
+    "video",
+    "audio",
+    "anthology",
+    "z-image-turbo",
+    "ltx-video",
+    "stable-audio",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Artistic Software",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+]
+
+[project.urls]
+Homepage = "https://github.com/jbrick2070/signal-707-broadcast-console"
+Repository = "https://github.com/jbrick2070/signal-707-broadcast-console"
+Issues = "https://github.com/jbrick2070/signal-707-broadcast-console/issues"
+Documentation = "https://github.com/jbrick2070/signal-707-broadcast-console#readme"
+
+[tool.comfy]
+PublisherId = "fluxus"
+DisplayName = "Signal 707 Broadcast Console"
+Icon = ""
+"requires-comfyui" = ">=0.46.0"
+includes = ["example_workflows", "subgraphs"]

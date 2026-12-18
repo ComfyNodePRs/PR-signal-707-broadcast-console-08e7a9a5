@@ -1,0 +1,17 @@
+# Exclude build tools, tests, API exports, and repo metadata from the published Comfy Registry zip.
+# Only the declarative 3-line __init__.py, pyproject.toml, LICENSE, README.md,
+# example_workflows/*.json, and subgraphs/*.json ship.
+.git/
+.github/
+.gitignore
+.comfyignore
+.ruff_cache/
+.pytest_cache/
+tools/
+tests/
+docs/
+api_exports/
+__pycache__/
+*.pyc
+*.pyo
+*.log
